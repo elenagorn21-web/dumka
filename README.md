@@ -1,10 +1,10 @@
 # Dumka
 
-Static proposal page for Restoran Dumka.
+Static site for atesresto.com (GitHub Pages).
 
 ## Files
 
-- `index.html` - standalone Ukrainian proposal page.
+- `index.html` - Polish offer: anti-crisis restaurant audit (ATES).
 
 ## Deployment
 
@@ -13,5 +13,5 @@ Netlify, Vercel, or GoDaddy hosting. The root `index.html` is the entry page.
 
 ## Pages
 
-- `index.html` - proposal page
+- `index.html` - restaurant audit offer (PL)
 - `anketa.html` - owner questionnaire
